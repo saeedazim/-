@@ -1,0 +1,10 @@
+{
+  "name": "حسابیار صوتی هوشمند (آزمایشی)",
+  "description": "اپلیکیشن حسابیار صوتی هوشمند - توسعه یافته توسط سعید عظیم (Saeed Azim). ثبت و مدیریت مالی با فرمان صوتی و هوش مصنوعی.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
